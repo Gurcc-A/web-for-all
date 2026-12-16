@@ -14,7 +14,7 @@ window.SITE_EMBEDS = {
   'did-g1':'files/Grupa-1-Doslidnyky-potreb.pdf#view=FitH', 'did-g2':'files/Grupa-2-Audytory.pdf#view=FitH', 'did-g3':'files/Grupa-3-Konstruktory.pdf#view=FitH',   // Word-завдання зі схемами (3 групи)
   'xls-g1':'files/Opytuvannia-grupa-1-Doslidnyky-potreb.pdf#view=Fit', 'xls-g2':'files/Opytuvannia-grupa-2-Audytory.pdf#view=Fit', 'xls-g3':'files/Opytuvannia-grupa-3-Konstruktory.pdf#view=Fit',   // Excel-файли з діаграмами
   'video-intro':'https://www.youtube.com/embed/Ed31ntbFBuM', 'video-tools':'https://www.youtube.com/embed/svx_CQ5uiYU', 'video-interview':'https://www.youtube.com/embed/w4mCuA4ArO8',
-  'mindmap':'https://www.mindomo.com/mindmap/5c2e3950096e471e871ec870f45a4059', 'poster-1':'https://view.genially.com/6b1484d6f911faf12f4f30ec', 'poster-2':'', 'poster-3':'',  // сторінка «Методичні матеріали»; плакати можуть бути і картинками (.png/.jpg)
+  'mindmap':'https://www.mindomo.com/mindmap/5c2e3950096e471e871ec870f45a4059', 'poster-1':'https://view.genially.com/6b1484d6f911faf12f4f30ec', 'poster-2':'https://view.genially.com/6b211e61720a733f58956491', 'poster-3':'',  // сторінка «Методичні матеріали»; плакати можуть бути і картинками (.png/.jpg)
   'app-1':'https://learningapps.org/watch?v=p7ur9cmnn26', 'app-2':'https://learningapps.org/watch?v=p9rrfckgc26', 'app-3':'https://learningapps.org/watch?v=pe6pm3ygk26',
   /* Сторінка «Звіт». Відео: посилання YouTube embed, Google Drive (…/preview) або файл .mp4 (напр. 'files/zvit.mp4').
      Презентація: Google Slides → Опублікувати в Інтернеті → Вбудувати, або Canva/Genially. */
